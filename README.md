@@ -18,4 +18,4 @@ Z1TS_Technical_Developer_Guide_v0.9.43 .docx (and also a pdf version) – This i
 
 There are also two “.json” files and one “.md” – these are only used if you want ChatGPT to modify the calculator to your own liking. These files contain deeper information that ChatGPT would use to understand the construction. I you want to modify the calculator just give ChatGPT the Z1TS_v0.9.43_RELEASE_PACKAGE.zip file and it will have all at needs to modify the html.
 
-![Full Screenshot](/images/FullScreenshot.png)
+![Full Screenshot](/FullScreenshot.png)

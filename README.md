@@ -8,6 +8,7 @@ The application is a simple html that runs directly in your browser, no installa
 And yes, you can pronounce it “zits”!
 
 What you see in the downloadable zip file: There are a number of files
+
 Z1TS_Makera_Z1_Tooling_and_Speeds_v0.9.43.html – this is the actual calculator just open it in your browser.
 
 There are 3 manuals to assist you at whatever level you require”

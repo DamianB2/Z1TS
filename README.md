@@ -3,7 +3,9 @@
 Z1TS Feeds & Speeds Calculator for the Makera Z1
 Z1TS is an independent feeds-and-speeds (F&S) calculator for owners of the Makera Z1 CNC machine. It helps users select tooling and obtain cutting recommendations for CNC cutters (bits, tools) and materials. Z1TS can be used with cutters from Makera as well as other manufacturers. Simply enter the cutter's geometry, dimensions and intended material, and the calculator will present settings and guidance for that cutter. Z1TS draws on Makera-published tooling and machining information where available. If there isn’t matching Makera tool data, the calculator may use interpolation. If there isn’t sufficient data for interpolation it will calculate F&S from known CNC machining formulas as well as material specs. 
 The application is a simple html that runs directly in your browser, no installation required.
+
 And yes, you can pronounce it “zits”!
+
 What you see in the downloadable zip file: There are a number of files
 Z1TS_Makera_Z1_Tooling_and_Speeds_v0.9.43.html – this is the actual calculator just open it in your browser.
 There are 3 manuals to assist you at whatever level you require”
